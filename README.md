@@ -83,22 +83,16 @@ Everything profiled for Cigna is published on APIs.io rather than in this reposi
 - [Cigna MedicationKnowledge API](https://apis.io/apis/cigna/cigna-medicationknowledge-api/) — The MedicationKnowledge API from Cigna — 1 operation(s) for medicationknowledge.
 - [Cigna Observation API](https://apis.io/apis/cigna/cigna-observation-api/) — The Observation API from Cigna — 1 operation(s) for observation.
 - [Cigna Organization API](https://apis.io/apis/cigna/cigna-organization-api/) — The Organization API from Cigna — 1 operation(s) for organization.
-- [Cigna Patient API](https://apis.io/apis/cigna/cigna-patient-api/) — The Patient API from Cigna — 4 operation(s) for patient.
 - [Cigna Practitioner API](https://apis.io/apis/cigna/cigna-practitioner-api/) — The Practitioner API from Cigna — 2 operation(s) for practitioner.
-- [Cigna Healthcare Service API](https://apis.io/apis/cigna/cigna-healthcare-service-api/) — The Healthcare Service API from Cigna — 1 operation(s) for healthcare service.
-- [Cigna Insurance Plan API](https://apis.io/apis/cigna/cigna-insurance-plan-api/) — The Insurance Plan API from Cigna — 2 operation(s) for insurance plan.
-- [Cigna Medication Request API](https://apis.io/apis/cigna/cigna-medication-request-api/) — The Medication Request API from Cigna — 1 operation(s) for medication request.
-- [Cigna Practitioner Role API](https://apis.io/apis/cigna/cigna-practitioner-role-api/) — The Practitioner Role API from Cigna — 1 operation(s) for practitioner role.
+- [Cigna Healthcare Service API](https://apis.io/apis/cigna/cigna-healthcare-service-api/) — The Healthcare Service API from Cigna, for healthcare service.
+- [Cigna Insurance Plan API](https://apis.io/apis/cigna/cigna-insurance-plan-api/) — The Insurance Plan API from Cigna, for insurance plan.
+- [Cigna Medication Request API](https://apis.io/apis/cigna/cigna-medication-request-api/) — The Medication Request API from Cigna, for medication request.
+- [Cigna Patient API](https://apis.io/apis/cigna/cigna-patient-api/) — The Patient API from Cigna, for patient.
+- [Cigna Practitioner Role API](https://apis.io/apis/cigna/cigna-practitioner-role-api/) — The Practitioner Role API from Cigna, for practitioner role.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/cigna/](https://apis.io/graphqls/cigna/cigna-graphql/)
 
 #### Agentic access (1)
 
@@ -149,11 +143,19 @@ Postman and Open Collection request collections.
 - [Cigna Drug Formulary Bulk Data HealthcareService API](https://apis.io/collections/cigna/postman-cigna-healthcareservice-api/)
 - …and 9 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Cigna Insurance Plan Api Certification Overlay](https://apis.io/overlays/cigna/cigna-insurance-plan-api-certification-overlay/)
+- [Cigna Medicationknowledge Api Certification Overlay](https://apis.io/overlays/cigna/cigna-medicationknowledge-api-certification-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Cigna — jsonschema rules](https://apis.io/rules/cigna/cigna-jsonschema-spectral-rules/)
+- [Cigna API Rules](https://apis.io/rules/cigna/cigna-rules/)
 
 #### Security (4)
 
@@ -194,26 +196,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.cigna.com/)
 - [Documentation](https://developer.cigna.com/docs/service-apis)
+- [Getting started](https://www.cigna.com/employers/insights/getting-started-in-wellness)
+- [Pricing](https://www.cigna.com/individuals-families/shop-plans/plans-through-employer)
 - [Support](https://developer.cigna.com/support)
 - [Blog](https://newsroom.cigna.com/)
-- [Terms of service](https://www.cigna.com/legal/terms-of-use)
-- [Privacy policy](https://www.cigna.com/legal/privacy)
+- [Compliance](https://trust.cigna.com/)
+- [Terms of service](https://www.cigna.com/legal/compliance/terms-of-use)
+- [Privacy policy](https://www.cigna.com/legal/compliance/privacy-notices)
 - [GitHub](https://github.com/Cigna)
 
 ## API Evangelist rating
 
-**Kin Score 31.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 46.7 |
+| Contract quality | 52.9 |
 | Contract governance | 9.8 |
-| Operational transparency | 7.9 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 15.5 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 26.6** — agent-aware
+**Agent readiness 27.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -236,6 +241,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.2** — Health
 
