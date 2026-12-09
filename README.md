@@ -84,11 +84,11 @@ Everything profiled for Cigna is published on APIs.io rather than in this reposi
 - [Cigna Observation API](https://apis.io/apis/cigna/cigna-observation-api/) — The Observation API from Cigna — 1 operation(s) for observation.
 - [Cigna Organization API](https://apis.io/apis/cigna/cigna-organization-api/) — The Organization API from Cigna — 1 operation(s) for organization.
 - [Cigna Practitioner API](https://apis.io/apis/cigna/cigna-practitioner-api/) — The Practitioner API from Cigna — 2 operation(s) for practitioner.
-- [Cigna Healthcare Service API](https://apis.io/apis/cigna/cigna-healthcare-service-api/) — The Healthcare Service API from Cigna, for healthcare service.
-- [Cigna Insurance Plan API](https://apis.io/apis/cigna/cigna-insurance-plan-api/) — The Insurance Plan API from Cigna, for insurance plan.
-- [Cigna Medication Request API](https://apis.io/apis/cigna/cigna-medication-request-api/) — The Medication Request API from Cigna, for medication request.
-- [Cigna Patient API](https://apis.io/apis/cigna/cigna-patient-api/) — The Patient API from Cigna, for patient.
-- [Cigna Practitioner Role API](https://apis.io/apis/cigna/cigna-practitioner-role-api/) — The Practitioner Role API from Cigna, for practitioner role.
+- [Cigna Healthcare Service API](https://apis.io/apis/cigna/cigna-healthcare-service-api/) — The Healthcare Service API from Cigna — 1 operation(s) for healthcare service.
+- [Cigna Insurance Plan API](https://apis.io/apis/cigna/cigna-insurance-plan-api/) — The Insurance Plan API from Cigna — 2 operation(s) for insurance plan.
+- [Cigna Medication Request API](https://apis.io/apis/cigna/cigna-medication-request-api/) — The Medication Request API from Cigna — 1 operation(s) for medication request.
+- [Cigna Patient API](https://apis.io/apis/cigna/cigna-patient-api/) — The Patient API from Cigna — 4 operation(s) for patient.
+- [Cigna Practitioner Role API](https://apis.io/apis/cigna/cigna-practitioner-role-api/) — The Practitioner Role API from Cigna — 1 operation(s) for practitioner role.
 
 ### Published properties
 
